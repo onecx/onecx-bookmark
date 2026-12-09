@@ -7,9 +7,9 @@ dependencies:
   version: 0.0.0-rc.165
 - name: onecx-bookmark-bff
   repository: oci://ghcr.io/onecx/charts
-  version: 0.0.0-rc.149
+  version: 0.0.0-rc.152
 - name: onecx-bookmark-ui
   repository: oci://ghcr.io/onecx/charts
   version: 0.0.0-rc.179
-digest: sha256:92bae7abcc7929463c7b49a80db8f25f792639d829437ed4899ff03f61e9a4a2
-generated: "2026-12-09T21:25:00.474266794Z"
+digest: sha256:920ba30cf5fea1797ea7e4ca28d77d4e52148bd3d579af4a338b75d0ff57300f
+generated: "2026-12-09T21:37:18.153912738Z"
