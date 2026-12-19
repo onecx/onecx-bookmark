@@ -4,12 +4,12 @@ dependencies:
   version: 0.4.0
 - name: onecx-bookmark-svc
   repository: oci://ghcr.io/onecx/charts
-  version: 0.0.0-rc.167
+  version: 0.0.0-rc.168
 - name: onecx-bookmark-bff
   repository: oci://ghcr.io/onecx/charts
   version: 0.0.0-rc.154
 - name: onecx-bookmark-ui
   repository: oci://ghcr.io/onecx/charts
   version: 0.0.0-rc.181
-digest: sha256:1bf3d4cb789123ce48efd4a4fab09d1469fd524f37e49849faa53c651b73b99d
-generated: "2026-12-18T07:57:56.026478564Z"
+digest: sha256:18c3b755cdfb3476b29a4a61e1ac30b6eb5d557aca228537434d28af44597e8d
+generated: "2026-12-19T13:02:42.731116549Z"
